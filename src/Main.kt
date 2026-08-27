@@ -8,7 +8,7 @@ fun main() {
         1 -> println("O número: $x é Ímpar")
     }
 
-//símbolos de peixinhos do print, por favor ignorar
+    //símbolos de peixinhos do print, por favor ignorar
     println("-----\uD80C\uDD9D \uD80C\uDD9F \uD80C\uDD9E-----")
     println("- exercício 2 - Positivo, Negativo ou Zero -")
     var n = 2
@@ -45,30 +45,33 @@ fun main() {
     println("-----\uD80C\uDD9D \uD80C\uDD9F \uD80C\uDD9E-----")
     println("- exercício 5 - Soma de números do Array -")
     val array1 = arrayOf(1, 2, 3, 4)
-    var soma = 0
-    var j = 0
+    var result = 0
 
-    while (j < array1.size) {
-        soma += array1[j]
-        j++
+    for (produto in array1){
+        result = produto + result
     }
 
-    println("A soma dos números do array é: $soma")
+    //var array1(1..100).toList()
+    //como colocar os valores de forma automática no array
+
+    println("A soma dos números do array é: $result")
 
     println("-----\uD80C\uDD9D \uD80C\uDD9F \uD80C\uDD9E-----")
     println("- exercício 6 - Maior número de um array -")
-    val array = arrayOf(1, 2, 3, 4)
-    val maior = array.maxOrNull()
-    println("O maior número do array é: $maior")
+    val array = arrayOf(-5,-2,-3)
+    val maiorValor = array.max()
+
+    println("O maior número do array é: $maiorValor")
 
     println("-----\uD80C\uDD9D \uD80C\uDD9F \uD80C\uDD9E-----")
     println("- exercício 7 - Contagem Regressiva -")
-    var inicio = 10
+    var contador = 10
 
-    while (inicio >= 0){
-        println(inicio)
-        inicio--
+    while (contador >= 0){
+        println(contador)
+        contador--
     }
+    //ou for (numero in contador downTo 0) e printa o numero
 
     println("-----\uD80C\uDD9D \uD80C\uDD9F \uD80C\uDD9E-----")
     println("- exercício 8 - Soma de números pares -")
@@ -109,11 +112,10 @@ fun calcularMedia(nota1: Int, nota2: Int, nota3: Int){
     val calc = notas.sum()/notas.size
 
     println("A média do(a) aluno(a) é: $calc")
-
 }
 
 fun calcularFahrenheit(celsius: Double){
-    val fahrenheit = celsius * 1.8 + 32
+    val fahrenheit = (celsius * 1.8) + 32
 
     println("$celsius °C é igual a $fahrenheit °F")
 
